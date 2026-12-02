@@ -1,0 +1,2 @@
+# Publish the hidden .well-known folder (Android app verification for Dreamsphere). Nothing else changes.
+include: [".well-known"]

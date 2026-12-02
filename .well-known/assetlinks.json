@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.onefjef73.dreamsphere",
+        "sha256_cert_fingerprints": ["74:8A:67:50:11:61:07:B0:DB:66:D3:82:0F:19:5E:B6:C6:71:E0:AC:EA:AC:E5:F4:04:15:EE:D7:83:A5:78:54"]
+      }
+    }]
